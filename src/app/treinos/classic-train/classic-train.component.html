@@ -1,0 +1,60 @@
+<section class="mb-5">
+  <div class="d-flex align-items-center gap-2 mb-2">
+    <h3 class="section-title mb-0">Classic Physique</h3>
+    <span class="badge split-badge">Ênfase: estética, proporção, volume moderado-alto</span>
+    <span class="badge tag">Carga: <strong>pesado/moderado</strong></span>
+  </div>
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <img class="img-fit w-100 rounded shadow" [src]="bodybuilderClassic.classic.enum" alt="Natural Physique">
+      <a routerLink="/Natural-Physique" class="btn btn-primary mt-3">Ver treino</a>
+    </div>
+    <div class="col-lg-7">
+      <div class="card p-3 h-100">
+        <div class="plan-grid">
+          <div>
+            <h5 class="mb-2">Divisão semanal (exemplo)</h5>
+            <ul class="mb-3">
+              <li *ngFor="let dia of DiasTreino">
+                {{ dia.dia }}: {{ dia.musculos }}
+              </li>
+
+            </ul>
+            <span class="badge text-bg-dark">RPE 7–9</span>
+            <span class="badge text-bg-dark">12–20 séries/grupo/semana</span>
+          </div>
+          <div>
+            <h5 class="mb-2">Sessão (amostra — Peito)</h5>
+            <ol class="mb-3">
+              <li>Supino reto barra — 4×6–8 (progressivo)</li>
+              <li>Supino inclinado halteres — 4×8–10</li>
+              <li>Crucifixo na máquina — 3×10–12 (2s pico)</li>
+              <li>Cross-over alto — 3×12–15 (drop final)</li>
+              <li>Pose: 6–8 min de poses clássicas</li>
+            </ol>
+            <span class="badge text-bg-secondary">Descanso: 90–150s compostos · 60–90s isoladores</span>
+          </div>
+          <div>
+            <h5 class="mb-2">Dieta (estimativa)</h5>
+            <ul class="mb-2">
+              <li>Calorias: manutenção a leve superávit (+5–10%)</li>
+              <li class="macro">Proteína: 1.8–2.2 g/kg</li>
+              <li class="macro">Carbo: 3–6 g/kg (ciclado dias pesados)</li>
+              <li class="macro">Gorduras: 0.6–1.0 g/kg</li>
+            </ul>
+            <p class="small-note">Carb-up leve em dias de pernas/costas; refeição livre semanal opcional.</p>
+          </div>
+          <div>
+            <h5 class="mb-2">Recuperação</h5>
+            <ul class="mb-2">
+              <li>Sono: 7.5–9 h/noite</li>
+              <li>Mobilidade: 10–15 min pós-treino</li>
+              <li>Deload: a cada 6–8 semanas (volume −30%)</li>
+            </ul>
+            <span class="badge text-bg-success">Adequado para atletas intermediários/avançados</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

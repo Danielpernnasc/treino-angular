@@ -1,0 +1,47 @@
+<app-nav></app-nav>
+<div class="container mt-4">
+  <h2>Bem-vindo!</h2>
+  <p>Escolha um dos treinos abaixo para saber mais:</p>
+  <div class="row g-4 mb-4">
+    <div class="col-12" *ngFor="let treino of treinos; let i = index">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">{{ treino.titulo }}</h5>
+          <p class="card-text">{{ treino.resumo }}</p>
+          <button class="btn btn-outline-primary mt-auto" (click)="expandirCard(i)">
+            {{ cardExpandido === i ? 'Fechar' : 'Expandir' }}
+          </button>
+          <div *ngIf="cardExpandido === i" class="mt-3">
+            <ng-container [ngSwitch]="treino.selector">
+              <app-classic-train *ngSwitchCase="'classic'" [bodybuilderClassic]="imageClassic"
+                [DiasTreino]="treino.diasTreino">
+              </app-classic-train>
+              <app-open-train *ngSwitchCase="'open'" [bodybuilderOpen]="imageOpen" [DiasTreino]="treino.diasTreino">
+              </app-open-train>
+              <app-mens-train *ngSwitchCase="'mens'" [bodybuilderMens]="imageMens"
+                [DiasTreino]="treino.diasTreino"></app-mens-train>
+              <app-natural-train *ngSwitchCase="'natural'" [bodybuilderNatural]="imageNatural"
+                [DiasTreino]="treino.diasTreino"></app-natural-train>
+            </ng-container>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Templates dos detalhes dos treinos -->
+<ng-template #classicDetalhe>
+  <p>Detalhes completos do treinamento Classic Physique...</p>
+</ng-template>
+<ng-template #openDetalhe>
+  <p>Detalhes completos do treinamento Open...</p>
+</ng-template>
+<ng-template #MensDetalhe>
+  <p>Detalhes completos do treinamento Classic Physique...</p>
+</ng-template>
+<ng-template #NaturalDetalhes>
+  <p>Detalhes completos do treinamento Open...</p>
+</ng-template>
+<!-- Adicione outros templates conforme necessário -->

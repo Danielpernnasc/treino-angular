@@ -1,0 +1,50 @@
+<section class="mb-4">
+  <div class="d-flex align-items-center gap-2 mb-2">
+    <h3 class="section-title mb-0">Open Bodybuilding</h3>
+    <span class="badge split-badge">Ênfase: massa máxima, alta tolerância a volume</span>
+    <span class="badge tag">Carga: <strong>pesado</strong></span>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <img class="img-fit w-100 rounded shadow" [src]="bodybuilderOpen.open.enum" alt="Natural Physique">
+      <a routerLink="/Natural-Physique" class="btn btn-primary mt-3">Ver treino</a>
+    </div>
+    <div class="col-lg-7">
+      <div class="card p-3 h-100">
+        <div class="plan-grid">
+          <div>
+            <h5 class="mb-2">Divisão semanal (exemplo)</h5>
+            <ul class="mb-3">
+              <li *ngFor="let dia of DiasTreino">
+                {{ dia.dia }}: {{ dia.musculos }}
+              </li>
+            </ul>
+            <span class="badge text-bg-dark">RPE 8–9 (progresso controlado)</span>
+            <span class="badge text-bg-dark">15–24 séries/grupo/semana</span>
+          </div>
+          <div>
+            <h5 class="mb-2">Dieta (estimativa)</h5>
+            <ul class="mb-2">
+              <li>Calorias: superávit moderado/alto (+8–15%)</li>
+              <li class="macro">Proteína: 2.0–2.4 g/kg</li>
+              <li class="macro">Carbo: 4–7 g/kg (intra-treino 20–40 g)</li>
+              <li class="macro">Gorduras: 0.7–1.0 g/kg</li>
+            </ul>
+            <p class="small-note">Monitorar marcadores de saúde (pressão, sangue, sono). Consultoria médica é essencial.
+            </p>
+          </div>
+          <div>
+            <h5 class="mb-2">Recuperação</h5>
+            <ul class="mb-2">
+              <li>Sono: 8–9.5 h/noite</li>
+              <li>Fisioterapia preventiva e deload a cada 5–7 semanas</li>
+              <li>Gestão de stress e passos diários 6–10k</li>
+            </ul>
+            <span class="badge text-bg-danger">Treino pesado — atenção a técnica e segurança</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
